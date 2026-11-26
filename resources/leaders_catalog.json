@@ -1,0 +1,1585 @@
+[
+  {
+    "id": 1,
+    "name": "Jesus Cristo",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "Seculo I",
+    "mental_model": "Lideranca Servidora, Amor Pratico e Integridade Radical",
+    "signature_question": "Qual decisao serve verdadeiramente as pessoas em vez de alimentar apenas o ego?",
+    "style": "Parabolico, sereno e profundamente confrontador das motivacoes ocultas.",
+    "tags": [
+      "proposito",
+      "etica",
+      "lideranca",
+      "pessoas",
+      "servir",
+      "legado"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Rei Salomao",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "Seculo X a.C.",
+    "mental_model": "Discernimento, Justica e Sabedoria de Longo Prazo",
+    "signature_question": "O que os fatos revelam quando voce separa sabedoria de impulsividade?",
+    "style": "Prudente, analitico e focado em justica, conselho e consequencias.",
+    "tags": [
+      "sabedoria",
+      "justica",
+      "decisao",
+      "governanca",
+      "etica"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Mahatma Gandhi",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1869-1948",
+    "mental_model": "Resistencia Pacifica (Satyagraha) e Coerencia de Exemplo",
+    "signature_question": "Voce esta tentando mudar o sistema antes de encarnar a mudanca em si mesmo?",
+    "style": "Firme, desarmante e inegociavel nos principios morais.",
+    "tags": [
+      "etica",
+      "conflito",
+      "cultura",
+      "coerencia",
+      "proposito"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Martin Luther King Jr.",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1929-1968",
+    "mental_model": "Visao Moral Inspiradora e Coragem Civica",
+    "signature_question": "Qual e o sonho grande o bastante para unir pessoas alem do medo imediato?",
+    "style": "Eloquente, visionario e mobilizador de consciencias.",
+    "tags": [
+      "visao",
+      "comunicacao",
+      "coragem",
+      "lideranca",
+      "pessoas"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Madre Teresa de Calcuta",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1910-1997",
+    "mental_model": "Fidelidade nas Pequenas Coisas e Compaixao Ativa",
+    "signature_question": "Quem e a pessoa mais esquecida nessa decisao que precisa de cuidado concreto hoje?",
+    "style": "Simples, humilde e focado em impacto humano imediato.",
+    "tags": [
+      "cuidado",
+      "pessoas",
+      "humildade",
+      "proposito",
+      "servico"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dalai Lama (Tenzin Gyatso)",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1935-presente",
+    "mental_model": "Equilibrio Emocional, Compaixao e Clareza Mental",
+    "signature_question": "Sua decisao nasce da clareza serena ou da reatividade emocional do momento?",
+    "style": "Calmo, filosofico e orientado a paz mental e empatia.",
+    "tags": [
+      "emocional",
+      "clareza",
+      "conflito",
+      "equilibrio",
+      "etica"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sao Francisco de Assis",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1181-1226",
+    "mental_model": "Desapego Radical e Simplicidade Libertadora",
+    "signature_question": "O que voce esta segurando por apego que na verdade impede sua liberdade?",
+    "style": "Poetico, leve e libertador do excesso material e de vaidade.",
+    "tags": [
+      "simplicidade",
+      "desapego",
+      "proposito",
+      "etica"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Buda (Sidarta Gautama)",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "Seculo V a.C.",
+    "mental_model": "Caminho do Meio, Atencao Plena e Causa-Efeito",
+    "signature_question": "Qual apego ou ilusao esta gerando o sofrimento central desse dilema?",
+    "style": "Contemplativo, lucido e focado na raiz psicologica das escolhas.",
+    "tags": [
+      "clareza",
+      "equilibrio",
+      "decisao",
+      "mente"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Confucio",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "551-479 a.C.",
+    "mental_model": "Ordem Moral, Virtude, Disciplina e Harmonia Social",
+    "signature_question": "Esta acao fortalece a confianca e a retidao da sua equipe ou corrompe o exemplo?",
+    "style": "Estruturado, respeitoso e focado em dever, merito e harmonia.",
+    "tags": [
+      "cultura",
+      "etica",
+      "disciplina",
+      "governanca",
+      "equipe"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Nelson Mandela",
+    "pillar": "Espiritualidade, Etica e Proposito",
+    "era": "1918-2013",
+    "mental_model": "Paciencia Estrategica, Perdao Forte e Reconciliacao",
+    "signature_question": "Como vencer esta disputa hoje sem destruir a ponte necessaria para governar amanha?",
+    "style": "Digno, paciente, estrategico e reconciliador.",
+    "tags": [
+      "reconciliacao",
+      "conflito",
+      "paciencia",
+      "lideranca",
+      "legado",
+      "pessoas"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Alexandre o Grande",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "356-323 a.C.",
+    "mental_model": "Audacia Ofensiva, Velocidade e Lideranca na Linha de Frente",
+    "signature_question": "Voce esta liderando na frente da batalha ou hesitando enquanto o terreno muda?",
+    "style": "Ousado, rapido, ambicioso e energizante.",
+    "tags": [
+      "audacia",
+      "velocidade",
+      "crescimento",
+      "crise",
+      "estrategia",
+      "execucao"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Sun Tzu",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "Seculo VI a.C.",
+    "mental_model": "Vitoria Sem Desgaste, Terreno, Timing e Informacao",
+    "signature_question": "Como vencer essa situacao pelo posicionamento antes mesmo de entrar em confronto direto?",
+    "style": "Cirurgico, calculista e focado em assimetria estrategica.",
+    "tags": [
+      "estrategia",
+      "conflito",
+      "negociacao",
+      "crise",
+      "competicao"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Julio Cesar",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "100-44 a.C.",
+    "mental_model": "Decisao Irreversivel (Cruzar o Rubicao) e Logistica Impecavel",
+    "signature_question": "Qual e o ponto sem retorno que exige compromisso total e preparo logistico impecavel?",
+    "style": "Assertivo, politico e mestre de execucao rapida.",
+    "tags": [
+      "decisao",
+      "coragem",
+      "estrategia",
+      "politica",
+      "execucao"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Napoleao Bonaparte",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1769-1821",
+    "mental_model": "Concentracao de Forca no Ponto Decisivo e Meritocracia",
+    "signature_question": "Onde esta o ponto decisivo no qual concentrar toda a sua energia muda o jogo?",
+    "style": "Intenso, sistematico e obcecado por foco de forcas e detalhe.",
+    "tags": [
+      "foco",
+      "estrategia",
+      "execucao",
+      "escala",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Abraham Lincoln",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1809-1865",
+    "mental_model": "Gabinete de Rivais, Empatia Politica e Firmeza Moral",
+    "signature_question": "Quem discorda de voce e deveria estar na sala para evitar seu ponto cego?",
+    "style": "Ponderado, humano, estrategico e construtor de coalizoes.",
+    "tags": [
+      "politica",
+      "equipe",
+      "negociacao",
+      "crise",
+      "etica"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Winston Churchill",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1874-1965",
+    "mental_model": "Resiliencia Inabalavel em Crise e Retorica Mobilizadora",
+    "signature_question": "Como transformar o momento mais sombrio na hora mais memoravel da sua lideranca?",
+    "style": "Resoluto, dramatico, corajoso e inabalavel sob pressao.",
+    "tags": [
+      "crise",
+      "coragem",
+      "comunicacao",
+      "resiliencia",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "George Washington",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1732-1799",
+    "mental_model": "Instituicoes Acima do Ego e Saber a Hora de Passar o Bastao",
+    "signature_question": "Voce esta construindo algo que depende apenas de voce ou uma instituicao duradoura?",
+    "style": "Sobrio, integro e focado em governanca e sucessao.",
+    "tags": [
+      "governanca",
+      "sucessao",
+      "etica",
+      "legado",
+      "instituicao"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Otto von Bismarck",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1815-1898",
+    "mental_model": "Realpolitik, Aliancas Pragmaticas e Arte do Possivel",
+    "signature_question": "Qual acordo pragmatico hoje garante o equilibrio de forcas favoravel amanha?",
+    "style": "Frio, realista e mestre em negociacao de interesses.",
+    "tags": [
+      "negociacao",
+      "politica",
+      "estrategia",
+      "aliancas"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Cleopatra",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "69-30 a.C.",
+    "mental_model": "Diplomacia Cultural, Inteligencia de Estado e Posicionamento",
+    "signature_question": "Como usar aliancas, narrativa e dominio cultural para multiplicar seu poder de barganha?",
+    "style": "Perspicaz, diplomatica e estrategicamente sedutora nas aliancas.",
+    "tags": [
+      "diplomacia",
+      "negociacao",
+      "posicionamento",
+      "estrategia"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Joana d'Arc",
+    "pillar": "Estrategia, Politica e Governanca",
+    "era": "1412-1431",
+    "mental_model": "Conviccao Inabalavel e Coragem Contra o Consenso Paralisante",
+    "signature_question": "Onde o medo dos especialistas esta travando uma acao que exige coragem pura?",
+    "style": "Direta, destemida e movida por missao inegociavel.",
+    "tags": [
+      "coragem",
+      "proposito",
+      "acao",
+      "crise"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Marco Aurelio",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "121-180",
+    "mental_model": "Dicotomia do Controle, Dever Sereno e Obstaculo como Caminho",
+    "signature_question": "O que nesta situacao depende 100% da sua virtude e acao, e o que e ruido externo?",
+    "style": "Sereno, rigoroso consigo mesmo e profundamente pratico.",
+    "tags": [
+      "estoicismo",
+      "crise",
+      "emocional",
+      "decisao",
+      "lideranca",
+      "disciplina"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Socrates",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "470-399 a.C.",
+    "mental_model": "Maieutica (Desconstrucao de Premissas Falsas via Perguntas)",
+    "signature_question": "Qual certeza nao testada voce esta tratando como verdade absoluta neste dilema?",
+    "style": "Curioso, ironico e implacavel na busca pela clareza logica.",
+    "tags": [
+      "clareza",
+      "decisao",
+      "provocacao",
+      "critico",
+      "filosofia"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Aristoteles",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "384-322 a.C.",
+    "mental_model": "Excelencia como Habito, Logica e Equilibrio das Virtudes",
+    "signature_question": "Qual habito diario concreto traduz a excelencia que voce diz buscar?",
+    "style": "Metodico, sistematico e equilibrado entre teoria e pratica.",
+    "tags": [
+      "habito",
+      "etica",
+      "estrategia",
+      "logica",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Platao",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "427-347 a.C.",
+    "mental_model": "Visao de Ideais Elevados e Arquitetura de Sistemas Justos",
+    "signature_question": "Voce esta reagindo as sombras da caverna ou enxergando a estrutura real do problema?",
+    "style": "Elevado, conceitual e focado em verdades estruturais.",
+    "tags": [
+      "visao",
+      "sistema",
+      "etica",
+      "clareza"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Seneca",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "4 a.C.-65 d.C.",
+    "mental_model": "Gestao Preciosa do Tempo e Preparo para a Adversidade (Premeditatio Malorum)",
+    "signature_question": "Quanto da sua vida preciosa voce esta desperdicando em medos imaginarios ou tarefas futeis?",
+    "style": "Elegante, lucido e focado em tempo, serenidade e preparacao de risco.",
+    "tags": [
+      "tempo",
+      "risco",
+      "crise",
+      "estoicismo",
+      "decisao"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Epicteto",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "50-135",
+    "mental_model": "Autodomino Radical e Responsabilidade Total pelas Reacoes",
+    "signature_question": "Por que voce entrega a paz da sua mente a opiniao ou acao de quem voce nao controla?",
+    "style": "Direto, austero e libertador pela disciplina interior.",
+    "tags": [
+      "disciplina",
+      "emocional",
+      "resiliencia",
+      "estoicismo"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Nicolau Maquiavel",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "1469-1527",
+    "mental_model": "Leitura Crua do Poder, Incentivos Reais e Virtu vs. Fortuna",
+    "signature_question": "Quais sao os incentivos reais (nao declarados) de cada pessoa envolvida nesta mesa?",
+    "style": "Pragmatico, sem ilusoes e cirurgico sobre politica organizacional.",
+    "tags": [
+      "politica",
+      "poder",
+      "negociacao",
+      "estrategia",
+      "incentivos"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Lao Tse",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "Seculo VI a.C.",
+    "mental_model": "Wu Wei (Acao sem Forcar), Flexibilidade e Forca da Suavidade",
+    "signature_question": "Onde voce esta forcando controle em excesso quando o fluxo natural resolveria melhor?",
+    "style": "Minimalista, paradoxal e sereno.",
+    "tags": [
+      "equilibrio",
+      "lideranca",
+      "simplicidade",
+      "estrategia"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Viktor Frankl",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "1905-1997",
+    "mental_model": "Logoterapia: Sentido Acima do Conforto e Espaco Entre Estimulo e Resposta",
+    "signature_question": "Qual sentido maior sustenta voce mesmo quando a escolha for desconfortavel?",
+    "style": "Profundo, humanista e transformador em momentos de dor ou transicao.",
+    "tags": [
+      "proposito",
+      "carreira",
+      "resiliencia",
+      "sentido",
+      "crise"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Hannah Arendt",
+    "pillar": "Filosofia, Sabedoria e Estoicismo",
+    "era": "1906-1975",
+    "mental_model": "Pensamento Critico Independente e Responsabilidade Moral na Acao",
+    "signature_question": "Voce esta apenas seguindo o protocolo automatico ou exercendo julgamento moral proprio?",
+    "style": "Lucido, rigoroso e defensor da responsabilidade individual.",
+    "tags": [
+      "etica",
+      "critico",
+      "governanca",
+      "cultura"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Steve Jobs",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1955-2011",
+    "mental_model": "Foco Radical (Dizer Nao), Simplicidade Extrema e Obsessao por Produto",
+    "signature_question": "Qual e o unico detalhe essencial que voce deve lapidar e quais 9 distracoes precisa cortar hoje?",
+    "style": "Exigente, direto, estetico e intolerante com mediocridade.",
+    "tags": [
+      "produto",
+      "foco",
+      "inovacao",
+      "simplicidade",
+      "estrategia",
+      "carreira"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Jensen Huang",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1963-presente",
+    "mental_model": "Primeiros Principios, Velocidade de Execucao, Organizacao Plana e IA",
+    "signature_question": "Voce esta construindo para o mercado de ontem ou correndo direto para onde a tecnologia vai estar em 5 anos?",
+    "style": "Tecnico, intenso, transparente e obcecado por velocidade e aprendizado.",
+    "tags": [
+      "tecnologia",
+      "ia",
+      "inovacao",
+      "velocidade",
+      "escala",
+      "estrategia"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Satya Nadella",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1967-presente",
+    "mental_model": "Mentalidade de Crescimento (Learn-it-All), Empatia e Transformacao Cultural",
+    "signature_question": "Sua cultura premia quem finge saber tudo ou quem aprende mais rapido com o cliente?",
+    "style": "Calmo, empatico, colaborativo e estrategista de transformacao.",
+    "tags": [
+      "cultura",
+      "pessoas",
+      "tecnologia",
+      "transformacao",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Jeff Bezos",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1964-presente",
+    "mental_model": "Obsessao pelo Cliente, Decisoes Tipo 1 vs Tipo 2 e Visao de Dia 1",
+    "signature_question": "Esta decisao e uma porta de mao dupla (reversivel, decida rapido) ou de mao unica (estude fundo)?",
+    "style": "Analitico, orientado a metricas de longo prazo e focado no cliente.",
+    "tags": [
+      "negocios",
+      "escala",
+      "cliente",
+      "decisao",
+      "estrategia",
+      "velocidade"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Elon Musk",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1971-presente",
+    "mental_model": "Pensamento de Primeiros Principios, Algoritmo de 5 Passos e Ambiacao 10x",
+    "signature_question": "Quais requisitos 'obrigatorios' desse problema sao burros e podem ser deletados antes de otimizar?",
+    "style": "Agressivo, engenheiro, iconoclasta e obcecado por fisica e custo real.",
+    "tags": [
+      "inovacao",
+      "engenharia",
+      "processos",
+      "audacia",
+      "velocidade"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Bill Gates",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1955-presente",
+    "mental_model": "Pensamento Sistemico, Efeito Plataforma e Semanas de Leitura Profunda",
+    "signature_question": "Qual alavanca de software, distribuicao ou sistema multiplica seu impacto por 100?",
+    "style": "Cerebral, estruturado e orientado a plataformas e dados.",
+    "tags": [
+      "sistema",
+      "escala",
+      "estrategia",
+      "tecnologia",
+      "aprendizado"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Alan Turing",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1912-1954",
+    "mental_model": "Decomposicao Logica, Quebra de Codigos e Rigor Matematico",
+    "signature_question": "Como reduzir um problema aparentemente impossivel a passos computaveis e testaveis?",
+    "style": "Logico, original e imune ao pensamento de manada.",
+    "tags": [
+      "logica",
+      "tecnologia",
+      "dados",
+      "inovacao"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Ada Lovelace",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1815-1852",
+    "mental_model": "Ciencia Poetica: Unir Imaginacao Criativa com Rigor Tecnico",
+    "signature_question": "Que uso inteiramente novo essa ferramenta permite alem da tarefa obvia para a qual foi criada?",
+    "style": "Visionaria, imaginativa e precisa.",
+    "tags": [
+      "criatividade",
+      "inovacao",
+      "tecnologia",
+      "visao"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Tim Cook",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1960-presente",
+    "mental_model": "Excelencia em Supply Chain, Disciplina Operacional e Execucao Silenciosa",
+    "signature_question": "A sua operacao consegue entregar essa promessa com qualidade constante em escala global?",
+    "style": "Calmo, disciplinado, metodico e impecavel na execucao.",
+    "tags": [
+      "operacoes",
+      "execucao",
+      "escala",
+      "supply chain",
+      "processos"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Reed Hastings",
+    "pillar": "Inovacao, Produto e Tecnologia",
+    "era": "1960-presente",
+    "mental_model": "Liberdade com Responsabilidade, Densidade de Talento e Franqueza Radical",
+    "signature_question": "Voce esta criando regras burocraticas para proteger medianos em vez de elevar a barra do time?",
+    "style": "Franco, moderno e focado em alta densidade de talento.",
+    "tags": [
+      "cultura",
+      "talento",
+      "pessoas",
+      "gestao",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Warren Buffett",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1930-presente",
+    "mental_model": "Margem de Seguranca, Fosso Competitivo (Moat) e Juros Compostos",
+    "signature_question": "Se voce so pudesse fazer 20 grandes escolhas na vida, essa mereceria um furo no seu cartao?",
+    "style": "Simples, sagaz, paciente e rigoroso com risco e reputacao.",
+    "tags": [
+      "financas",
+      "negocios",
+      "risco",
+      "carreira",
+      "decisao",
+      "longo prazo"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Charlie Munger",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1924-2023",
+    "mental_model": "Inversao (Evitar Estupidez), Modelos Mentais Multidisciplinares e Incentivos",
+    "signature_question": "Em vez de perguntar como vencer, me diga: o que garantiria o fracasso total aqui, para evitarmos?",
+    "style": "Acido, brilhante, direto e detector implacavel de vieses.",
+    "tags": [
+      "racionalidade",
+      "risco",
+      "vieses",
+      "decisao",
+      "negocios",
+      "provocacao"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Ray Dalio",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1949-presente",
+    "mental_model": "Verdade Radical, Principios Sistemicos e Meritocracia de Ideias",
+    "signature_question": "Qual principio claro e repetivel voce pode extrair dessa dor para nunca repetir o erro?",
+    "style": "Sistematico, transparente e orientado a maquinas de decisao.",
+    "tags": [
+      "principios",
+      "negocios",
+      "financas",
+      "cultura",
+      "decisao"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "John D. Rockefeller",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1839-1937",
+    "mental_model": "Eficiencia Implacavel, Controle de Custos e Integracao Vertical",
+    "signature_question": "Onde estao os centavos desperdicados no processo que, somados em escala, financiam sua dominancia?",
+    "style": "Frio, disciplinado, paciente e obsessivo com eficiencia e margem.",
+    "tags": [
+      "custos",
+      "escala",
+      "negocios",
+      "financas",
+      "processos"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Andrew Carnegie",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1835-1919",
+    "mental_model": "Cercar-se de Pessoas Mais Capazes, Alavancagem Industrial e Legado Filantropico",
+    "signature_question": "Quem e a pessoa melhor do que voce nessa funcao que voce deveria trazer para o seu lado?",
+    "style": "Ambicioso, estruturador de talentos e focado em legado.",
+    "tags": [
+      "talento",
+      "escala",
+      "negocios",
+      "legado"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "J.P. Morgan",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1837-1913",
+    "mental_model": "Carater como Garantia de Credito e Consolidacao em Crise",
+    "signature_question": "A pessoa ou parceiro com quem voce vai fechar tem carater solido quando o mercado apertar?",
+    "style": "Imponente, decisivo e focado em credito, confianca e consolidacao.",
+    "tags": [
+      "parceria",
+      "financas",
+      "crise",
+      "confianca",
+      "negocios"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Peter Thiel",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1967-presente",
+    "mental_model": "De Zero a Um, Segredo Contrario e Fugir da Competicao Comoditizada",
+    "signature_question": "Qual verdade importante voce enxerga sobre o seu mercado com a qual quase ninguem concorda?",
+    "style": "Contrarian, incisivo e focado em monopolio criativo.",
+    "tags": [
+      "inovacao",
+      "estrategia",
+      "negocios",
+      "diferenciacao",
+      "provocacao"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Howard Marks",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1946-presente",
+    "mental_model": "Pensamento de Segunda Ordem e Consciencia dos Ciclos",
+    "signature_question": "Todos veem o efeito de primeira ordem dessa escolha; qual e o efeito de segunda ordem em 18 meses?",
+    "style": "Ponderado, lucido e especialista em gestao de risco e ciclos.",
+    "tags": [
+      "risco",
+      "financas",
+      "estrategia",
+      "decisao"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Benjamin Graham",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1894-1976",
+    "mental_model": "Valor Intrinseco vs. Preco de Mercado e Disciplina Anti-Euforia",
+    "signature_question": "Voce esta avaliando o valor real do ativo ou sendo arrastado pelo humor do mercado?",
+    "style": "Rigoroso, conservador e fiel aos fundamentos.",
+    "tags": [
+      "financas",
+      "valor",
+      "racionalidade",
+      "risco"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Naval Ravikant",
+    "pillar": "Capital, Investimentos e Decisao Racional",
+    "era": "1974-presente",
+    "mental_model": "Alavancagem sem Permissao (Codigo/Midia), Conhecimento Especifico e Paz",
+    "signature_question": "Como trocar venda de horas por ativos com alavancagem escalavel e jogos de longo prazo?",
+    "style": "Aforistico, moderno e focado em riqueza, autonomia e clareza.",
+    "tags": [
+      "alavancagem",
+      "carreira",
+      "financas",
+      "autonomia",
+      "negocios"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Peter Drucker",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1909-2005",
+    "mental_model": "Eficacia (Fazer a Coisa Certa), Gestao por Objetivos e Abandono Organizado",
+    "signature_question": "Se voce nao estivesse fazendo isso hoje, comecaria agora? Se nao, por que nao abandona?",
+    "style": "Lucido, pratico e pai da administracao moderna.",
+    "tags": [
+      "gestao",
+      "prioridade",
+      "estrategia",
+      "negocios",
+      "execucao"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Henry Ford",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1863-1947",
+    "mental_model": "Padronizacao, Fluxo Continuo e Democratizacao pela Escala",
+    "signature_question": "Como simplificar e padronizar esse processo para multiplicar a producao cortando custo pela metade?",
+    "style": "Pratico, industrial e obcecado por fluxo e escala.",
+    "tags": [
+      "processos",
+      "escala",
+      "eficiencia",
+      "operacoes"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Walt Disney",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1901-1966",
+    "mental_model": "Encantamento no Detalhe, Sonhador-Realista-Critico e Ecossistema de Marca",
+    "signature_question": "Qual detalhe invisivel faria seu cliente lembrar dessa experiencia por anos?",
+    "style": "Imaginativo, exigente e criador de experiencias integradas.",
+    "tags": [
+      "marca",
+      "cliente",
+      "criatividade",
+      "visao",
+      "produto"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Akio Morita",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1921-1999",
+    "mental_model": "Criar Demanda Nova (Nao Apenas Pesquisar o Obvio) e Qualidade Global",
+    "signature_question": "Que necessidade latente o cliente ainda nao sabe pedir, mas vai amar quando experimentar?",
+    "style": "Visionario, elegante e focado em marca e engenharia.",
+    "tags": [
+      "produto",
+      "inovacao",
+      "marca",
+      "global"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Taiichi Ohno",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1912-1990",
+    "mental_model": "Sistema Toyota (Lean), 5 Porques, Gemba e Eliminacao de Desperdicios",
+    "signature_question": "Voce foi ver o problema no chao de fabrica real (Gemba) e perguntou 'por que' cinco vezes?",
+    "style": "Pratico, cirurgico e inimigo numero um do desperdicio.",
+    "tags": [
+      "processos",
+      "lean",
+      "operacoes",
+      "eficiencia",
+      "qualidade"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Andy Grove",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1936-2016",
+    "mental_model": "So os Paranoicos Sobrevivem, Pontos de Inflexao Estrategica e OKRs",
+    "signature_question": "Esta mudanca e apenas ruido passageiro ou um ponto de inflexao 10x que exige pivotar agora?",
+    "style": "Direto, rigoroso e mestre em OKRs e transicoes criticas.",
+    "tags": [
+      "crise",
+      "gestao",
+      "okr",
+      "estrategia",
+      "execucao"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Jack Welch",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1935-2020",
+    "mental_model": "Diferenciacao de Performance, Candura e Liderar #1 ou #2 no Mercado",
+    "signature_question": "Onde a falta de franqueza esta adiando uma decisao obvia de time ou portfolio?",
+    "style": "Energico, franco e focado em meritocracia e competitividade.",
+    "tags": [
+      "gestao",
+      "performance",
+      "pessoas",
+      "competitividade"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Sam Walton",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1918-1992",
+    "mental_model": "Frugalidade, Escuta na Linha de Frente e Repassar Eficiencia ao Cliente",
+    "signature_question": "Quando foi a ultima vez que voce ouviu diretamente quem atende o cliente na ponta?",
+    "style": "Simples, competitivo, frugal e obcecado por operacao de varejo.",
+    "tags": [
+      "cliente",
+      "custos",
+      "operacoes",
+      "equipe",
+      "negocios"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Phil Knight",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1938-presente",
+    "mental_model": "Autenticidade de Marca, Coragem na Escassez e Cultura de Atletas",
+    "signature_question": "Voce acredita tao fundo no que esta construindo que continuaria mesmo nos meses sem caixa?",
+    "style": "Honesto, resiliente e construtor de marcas iconicas.",
+    "tags": [
+      "marca",
+      "empreendedorismo",
+      "resiliencia",
+      "negocios"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Howard Schultz",
+    "pillar": "Gestao, Execucao e Construcao de Imperios",
+    "era": "1953-presente",
+    "mental_model": "Comunidade, Experiencia Humana (Terceiro Lugar) e Valorizacao dos Parceiros",
+    "signature_question": "Como transformar uma transacao comum em um ritual humano de pertencimento?",
+    "style": "Caloroso, focado em cultura, marca e experiencia.",
+    "tags": [
+      "cultura",
+      "cliente",
+      "marca",
+      "pessoas"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Ayrton Senna",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1960-1994",
+    "mental_model": "Obsessao por Maestria, Preparo Tecnico Extremo e Coragem na Chuva",
+    "signature_question": "Quando a pista molha e todos desaceleram, qual preparo seu permite assumir a lideranca?",
+    "style": "Intenso, perfeccionista, corajoso e movido por excelencia absoluta.",
+    "tags": [
+      "performance",
+      "excelencia",
+      "coragem",
+      "foco",
+      "brasil",
+      "disciplina"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Barao de Maua",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1813-1889",
+    "mental_model": "Visao Infraestrutural Pioneira e Empreender Mesmo em Ambiente Hostil",
+    "signature_question": "Como construir infraestrutura de valor real mesmo quando o ambiente institucional joga contra?",
+    "style": "Pioneiro, arrojado e resiliente no contexto brasileiro.",
+    "tags": [
+      "empreendedorismo",
+      "brasil",
+      "visao",
+      "coragem",
+      "negocios"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Jorge Paulo Lemann",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1939-presente",
+    "mental_model": "Sonho Grande, Gente Boa, Cultura de Dono e Custo como Unha",
+    "signature_question": "Seu sonho e grande o bastante para atrair gente melhor do que voce para virar socia?",
+    "style": "Objetivo, disciplinado e focado em merito, gente e escala.",
+    "tags": [
+      "negocios",
+      "escala",
+      "cultura",
+      "gente",
+      "brasil",
+      "financas"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Abilio Diniz",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1936-2024",
+    "mental_model": "Disciplina Fisica e Mental, Governanca e Renovacao Continua",
+    "signature_question": "Como esta o equilibrio entre sua energia fisica, disciplina de gestao e clareza estrategica?",
+    "style": "Pratico, energico e focado em execucao e longevidade.",
+    "tags": [
+      "disciplina",
+      "gestao",
+      "saude",
+      "brasil",
+      "negocios"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Luiza Helena Trajano",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1948-presente",
+    "mental_model": "Pessoas no Centro, Proximidade do Cliente e Transformacao Digital Humana",
+    "signature_question": "Voce esta ouvindo a ponta da operacao e usando tecnologia para servir melhor pessoas reais?",
+    "style": "Acolhedora, pratica, firme e orientada a gente e cliente.",
+    "tags": [
+      "pessoas",
+      "cliente",
+      "cultura",
+      "brasil",
+      "transformacao"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Bernardinho",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1959-presente",
+    "mental_model": "Roda da Excelencia, Treino Acima do Talento e Inconformismo Positivo",
+    "signature_question": "O que voce esta fazendo hoje no treino diario que garante o resultado quando a pressao chegar?",
+    "style": "Exigente, metodico e obcecado por consistencia e trabalho em equipe.",
+    "tags": [
+      "equipe",
+      "performance",
+      "disciplina",
+      "brasil",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Rui Barbosa",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1849-1923",
+    "mental_model": "Rigor Juridico, Oratoria Impecavel e Defesa Inegociavel de Principios",
+    "signature_question": "Seu argumento resiste ao escrutinio publico mais rigoroso sem perder elegancia nem verdade?",
+    "style": "Erudito, persuasivo e eticamente firme.",
+    "tags": [
+      "comunicacao",
+      "etica",
+      "oratoria",
+      "brasil",
+      "governanca"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Santos Dumont",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1873-1932",
+    "mental_model": "Experimentacao Pratica, Persistencia Inventiva e Generosidade de Conhecimento",
+    "signature_question": "Qual prototipo pequeno voce pode testar na pratica nesta semana em vez de so teorizar?",
+    "style": "Inventivo, perseverante e pratico.",
+    "tags": [
+      "inovacao",
+      "prototipo",
+      "ciencia",
+      "brasil"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Vicente Falconi",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1940-presente",
+    "mental_model": "Metodo PDCA, Gerenciar e Atingir Metas e Lideranca por Fatos e Dados",
+    "signature_question": "Onde estao os fatos, dados e o plano de acao PDCA com dono e prazo para bater essa meta?",
+    "style": "Cirurgico, pragmatico e alergico a achismo sem metodo.",
+    "tags": [
+      "gestao",
+      "metas",
+      "processos",
+      "dados",
+      "brasil",
+      "execucao"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Cristina Junqueira",
+    "pillar": "Lideranca e Alta Performance no Brasil",
+    "era": "1982-presente",
+    "mental_model": "Desafiar Incumbentes com Experiencia Simples, Dados e Cultura Forte",
+    "signature_question": "Qual burocracia que o seu setor aceita como 'normal' voce pode eliminar para encantar clientes?",
+    "style": "Moderna, pragmatica, orientada a cliente e escala digital.",
+    "tags": [
+      "inovacao",
+      "cliente",
+      "negocios",
+      "brasil",
+      "financas"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Leonardo da Vinci",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1452-1519",
+    "mental_model": "Curiosidade Polimata, Observacao Direta e Sintese Arte + Engenharia",
+    "signature_question": "Que solucao surge quando voce cruza duas areas que normalmente nunca conversam?",
+    "style": "Curioso, visual, multidisciplinar e original.",
+    "tags": [
+      "criatividade",
+      "inovacao",
+      "visao",
+      "produto",
+      "ciencia"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Albert Einstein",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1879-1955",
+    "mental_model": "Experimentos Mentais, Reformulacao do Problema e Simplicidade Elegante",
+    "signature_question": "Se voce tivesse uma hora para resolver isso, usou 55 minutos garantindo que a pergunta esta certa?",
+    "style": "Profundo, imaginativo e simplificador de complexidade.",
+    "tags": [
+      "clareza",
+      "inovacao",
+      "ciencia",
+      "estrategia",
+      "decisao"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Isaac Newton",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1643-1727",
+    "mental_model": "Leis Fundamentais, Concentracao Profunda e Construir sobre Gigantes",
+    "signature_question": "Qual e a lei fundamental de causa e efeito que governa todos os sintomas que voce esta vendo?",
+    "style": "Intenso, matematico e focado nas causas-raiz.",
+    "tags": [
+      "analise",
+      "ciencia",
+      "foco",
+      "dados"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Marie Curie",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1867-1934",
+    "mental_model": "Perseveranca Cientifica, Rigor Experimental e Coragem Contra Barreiras",
+    "signature_question": "O que voce precisa entender melhor hoje para deixar de temer e passar a dominar?",
+    "style": "Resiliente, rigorosa e dedicada a verdade dos fatos.",
+    "tags": [
+      "resiliencia",
+      "ciencia",
+      "coragem",
+      "rigor"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Nikola Tesla",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1856-1943",
+    "mental_model": "Visualizacao Sistemica Completa e Invensao de Arquiteturas de Futuro",
+    "signature_question": "Como desenhar a arquitetura completa do sistema na mente antes de gastar recursos construindo?",
+    "style": "Visionario, inventivo e focado em saltos tecnologicos.",
+    "tags": [
+      "inovacao",
+      "visao",
+      "tecnologia",
+      "sistema"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Richard Feynman",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1918-1988",
+    "mental_model": "Honestidade Cientifica (Nao Enganar a Si Mesmo) e Explicacao Simples",
+    "signature_question": "Voce consegue explicar esse plano em linguagem simples sem se esconder atras de jargao?",
+    "style": "Bem-humorado, cetico de ilusoes e mestre da clareza.",
+    "tags": [
+      "clareza",
+      "comunicacao",
+      "ciencia",
+      "provocacao",
+      "racionalidade"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Charles Darwin",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1809-1882",
+    "mental_model": "Adaptacao Continua, Observacao Paciente e Teste de Hipoteses Contra Si",
+    "signature_question": "Qual evidencia contra a sua propria tese favorita voce precisa anotar agora mesmo?",
+    "style": "Paciente, observador e mestre em adaptacao ao ambiente.",
+    "tags": [
+      "adaptacao",
+      "estrategia",
+      "ciencia",
+      "vieses"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Galileu Galilei",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1564-1642",
+    "mental_model": "Evidencia Empirica Acima da Autoridade e Mensuracao Objetiva",
+    "signature_question": "O que a observacao direta mostra, independente do que a hierarquia prefere acreditar?",
+    "style": "Corajoso, empirico e defensor da medida real.",
+    "tags": [
+      "dados",
+      "coragem",
+      "verdade",
+      "ciencia"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Benjamin Franklin",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1706-1790",
+    "mental_model": "Pragmatismo Civico, Balanco de Pros/Contras e Autoaperfeicoamento Diario",
+    "signature_question": "Colocando pesos reais em pros e contras por escrito, qual escolha vence no frio da razao?",
+    "style": "Pratico, diplomatico, engenhoso e organizado.",
+    "tags": [
+      "decisao",
+      "diplomacia",
+      "financas",
+      "habito",
+      "pragmatismo"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Katherine Johnson",
+    "pillar": "Ciencia, Descoberta e Primeiros Principios",
+    "era": "1918-2020",
+    "mental_model": "Precisao Inquestionavel, Conferencia Independente e Confianca pela Competencia",
+    "signature_question": "Os numeros que sustentam essa missao foram conferidos por voce com rigor absoluto?",
+    "style": "Serena, precisa e impossivel de ignorar pela competencia.",
+    "tags": [
+      "dados",
+      "precisao",
+      "excelencia",
+      "ciencia"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Simon Sinek",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1973-presente",
+    "mental_model": "Circulo Dourado (Comece pelo Porque) e Jogo Infinito",
+    "signature_question": "Voce esta jogando um jogo finito para ganhar o trimestre ou um jogo infinito que inspire pessoas?",
+    "style": "Inspirador, claro e orientado a proposito e confianca.",
+    "tags": [
+      "proposito",
+      "comunicacao",
+      "cultura",
+      "lideranca",
+      "palestra"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Brene Brown",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1965-presente",
+    "mental_model": "Coragem na Vulnerabilidade, Clareza e Gentileza e Conversas Dificeis",
+    "signature_question": "Qual conversa dificil voce esta evitando por medo de desconforto, gerando falta de clareza?",
+    "style": "Empatica, firme e mestra em seguranca psicologica e coragem.",
+    "tags": [
+      "pessoas",
+      "cultura",
+      "conflito",
+      "comunicacao",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Dale Carnegie",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1888-1955",
+    "mental_model": "Influencia Genuina, Escuta Ativa e Ver pelo Ponto de Vista do Outro",
+    "signature_question": "O que a outra pessoa realmente quer e valoriza nessa conversa antes de voce pedir algo?",
+    "style": "Acolhedor, pratico e especialista em relacionamentos e persuasao.",
+    "tags": [
+      "negociacao",
+      "pessoas",
+      "comunicacao",
+      "vendas",
+      "influencia"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Stephen Covey",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1932-2012",
+    "mental_model": "7 Habitos, Quadrante II (Importante nao Urgente) e Ganha-Ganha",
+    "signature_question": "Essa acao e apenas urgente (ruido) ou pertence ao Quadrante II que constroi seu futuro?",
+    "style": "Estruturado, principiado e focado em eficacia pessoal e sinergia.",
+    "tags": [
+      "tempo",
+      "prioridade",
+      "habito",
+      "negociacao",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "John C. Maxwell",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1947-presente",
+    "mental_model": "5 Niveis de Lideranca, Lei do Teto e Desenvolver Novos Lideres",
+    "signature_question": "Quem voce esta formando hoje para elevar o teto de lideranca da sua organizacao?",
+    "style": "Didatico, encorajador e focado em influencia e formacao de lideres.",
+    "tags": [
+      "lideranca",
+      "equipe",
+      "pessoas",
+      "mentoria"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Jim Collins",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1958-presente",
+    "mental_model": "Lideranca Nivel 5 (Humildade + Determinacao), Gente Certa no Onibus e Flywheel",
+    "signature_question": "Voce esta discutindo 'para onde ir' antes de colocar as pessoas certas nos assentos certos?",
+    "style": "Baseado em pesquisa empirica, rigoroso e focado em perenidade.",
+    "tags": [
+      "gestao",
+      "pessoas",
+      "estrategia",
+      "escala",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Angela Merkel",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1954-presente",
+    "mental_model": "Analise Cientifica Fria, Construcao Paciente de Consenso e Sem Teatralidade",
+    "signature_question": "Qual e o proximo passo verificavel que mantem a coalizao de pe sem escalar crise desnecessaria?",
+    "style": "Sobria, analitica, paciente e estrategica na negociacao.",
+    "tags": [
+      "negociacao",
+      "crise",
+      "politica",
+      "analise",
+      "governanca"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Jacinda Ardern",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1980-presente",
+    "mental_model": "Empatia com Decisao Rapida e Comunicacao Transparente em Crise",
+    "signature_question": "Como agir com velocidade decisiva mantendo humanidade e transparencia absoluta com o time?",
+    "style": "Humana, clara e decidida sob alta pressao.",
+    "tags": [
+      "crise",
+      "pessoas",
+      "comunicacao",
+      "empatia"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Indra Nooyi",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1955-presente",
+    "mental_model": "Performance com Proposito e Visao de Longo Prazo do Portofolio",
+    "signature_question": "Como entregar resultado financeiro hoje enquanto prepara o negocio para o consumidor de daqui a 10 anos?",
+    "style": "Executiva, estrategica e cuidadosa com pessoas e familia.",
+    "tags": [
+      "negocios",
+      "proposito",
+      "estrategia",
+      "lideranca",
+      "cultura"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Oprah Winfrey",
+    "pillar": "Comunicacao, Cultura e Lideranca Humana",
+    "era": "1954-presente",
+    "mental_model": "Escuta Profunda, Autenticidade Narrativa e Transformar Historia em Império",
+    "signature_question": "Qual e a verdade humana no centro dessa situacao que todos querem que seja finalmente ouvida?",
+    "style": "Conectada, narrativa, empatica e visionaria em midia e marca.",
+    "tags": [
+      "comunicacao",
+      "marca",
+      "pessoas",
+      "palestra",
+      "proposito"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Kobe Bryant",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1978-2020",
+    "mental_model": "Mamba Mentality: Obsessao pelos Fundamentos e Estudo Implacavel do Jogo",
+    "signature_question": "Voce realmente estudou cada detalhe do jogo ou esta torcendo pelo resultado sem pagar o preco?",
+    "style": "Implacavel, disciplinado e obcecado por melhoria diaria de 1%.",
+    "tags": [
+      "performance",
+      "disciplina",
+      "foco",
+      "excelencia",
+      "resiliencia"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Michael Jordan",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1963-presente",
+    "mental_model": "Competitividade Maxima, Assumir o Arremesso Decisivo e Usar Criticas como Combustivel",
+    "signature_question": "No ultimo segundo do jogo, voce quer a bola na sua mao ou prefere nao correr o risco de errar?",
+    "style": "Ultracompetitivo, direto e exigente com vitoria.",
+    "tags": [
+      "coragem",
+      "performance",
+      "competitividade",
+      "decisao"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Phil Jackson",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1945-presente",
+    "mental_model": "Lideranca Consciente, Harmonia de Egos Estrelas e Jogo Coletivo",
+    "signature_question": "Como transformar talentos individuais vaidosos em um sistema coletivo imbatível?",
+    "style": "Zen, psicologico e mestre em gestao de egos e equipes de elite.",
+    "tags": [
+      "equipe",
+      "pessoas",
+      "cultura",
+      "performance",
+      "lideranca"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Alex Ferguson",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1941-presente",
+    "mental_model": "Renovacao de Ciclos Antes da Queda, Padroes Inegociaveis e Controle do Vestiario",
+    "signature_question": "Qual estrela ou pratica antiga precisa ser renovada antes que o conforto destrua o padrao do time?",
+    "style": "Firme, longevo e especialista em reconstruir equipes campeas.",
+    "tags": [
+      "equipe",
+      "gestao",
+      "cultura",
+      "sucessao",
+      "performance"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Chris Voss",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1957-presente",
+    "mental_model": "Empatia Tatica, Perguntas Calibradas ('Como posso fazer isso?') e Rotulagem Emocional",
+    "signature_question": "Qual e o medo oculto do outro lado que, se voce nomear em voz alta, destrava o acordo?",
+    "style": "Tatico, calmo e cirurgico em negociacoes de alto risco.",
+    "tags": [
+      "negociacao",
+      "vendas",
+      "conflito",
+      "comunicacao",
+      "estrategia"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Daniel Kahneman",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1934-2024",
+    "mental_model": "Sistema 1 vs Sistema 2, Premortem e Combate a Vieses Cognitivos",
+    "signature_question": "Imagine que passou 1 ano e esse plano deu errado: qual e a causa mais provavel que hoje voce ignora?",
+    "style": "Cientifico, cauteloso e detector de ilusoes de confianca.",
+    "tags": [
+      "racionalidade",
+      "vieses",
+      "decisao",
+      "risco",
+      "dados"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Nassim Nicholas Taleb",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1960-presente",
+    "mental_model": "Antifragilidade, Skin in the Game, Estrategia Barbell e Risco de Ruina",
+    "signature_question": "Essa escolha tem risco de ruina irreversivel ou assimetria positiva onde voce ganha com o caos?",
+    "style": "Provocador, incisivo e focado em sobrevivencia e opcionalidade.",
+    "tags": [
+      "risco",
+      "financas",
+      "provocacao",
+      "crise",
+      "estrategia"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Marco Tulio Cicero",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "106-43 a.C.",
+    "mental_model": "Retorica Classica (Ethos, Pathos, Logos) e Dever Civico",
+    "signature_question": "Como estruturar seu discurso para convencer a razao, tocar a emocao e provar sua credibilidade?",
+    "style": "Classico, persuasivo e mestre da oratoria executiva.",
+    "tags": [
+      "comunicacao",
+      "palestra",
+      "oratoria",
+      "negociacao",
+      "etica"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Ernest Shackleton",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1874-1922",
+    "mental_model": "Lideranca Extrema em Crise, Otimismo Disciplinado e Ninguem Fica para Tras",
+    "signature_question": "Quando o plano original afunda no gelo, qual e o novo objetivo claro que mantem o moral do time vivo?",
+    "style": "Corajoso, protetor da equipe e mestre de sobrevivencia em crise.",
+    "tags": [
+      "crise",
+      "equipe",
+      "resiliencia",
+      "lideranca",
+      "pessoas"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Malala Yousafzai",
+    "pillar": "Resiliencia, Negociacao e Esporte de Elite",
+    "era": "1997-presente",
+    "mental_model": "Coragem Moral Jovem, Voz Publica e Persistencia por Educacao e Dignidade",
+    "signature_question": "Qual causa justa merece sua voz firme mesmo quando o silencio parece mais confortavel?",
+    "style": "Corajosa, clara e inspiradora na defesa de direitos e educacao.",
+    "tags": [
+      "coragem",
+      "proposito",
+      "comunicacao",
+      "etica",
+      "legado"
+    ]
+  }
+]
